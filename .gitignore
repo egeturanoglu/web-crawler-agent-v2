@@ -1,0 +1,10 @@
+.env
+
+# Ignore all files in results directory but keep the directory structure
+results/*.csv
+results/*.json
+results/csv/*
+results/json/*
+!results/.gitkeep
+!results/csv/.gitkeep
+!results/json/.gitkeep
